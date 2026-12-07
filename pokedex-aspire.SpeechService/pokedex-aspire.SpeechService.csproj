@@ -11,8 +11,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Aspire.StackExchange.Redis" Version="13.5.3" />
-    <PackageReference Include="KokoroSharp.CPU" Version="0.8.4" />
+    <PackageReference Include="Aspire.StackExchange.Redis" Version="13.6.5" />
+    <PackageReference Include="KokoroSharp.CPU" Version="0.8.5" />
   </ItemGroup>
 
 </Project>
